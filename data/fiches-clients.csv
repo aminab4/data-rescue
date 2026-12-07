@@ -1,0 +1,61 @@
+id_fiche,source,nom_entreprise,reference_societe,statut_commercial,rue_facturation,code_postal,ville,pays
+C-101,CRM,Atelier Nacre,NOV-001,Client,,,Lyon,
+C-102,CRM,Brume Optique,NOV-002,Client,,,Lille,
+C-103,CRM,Cèdre Mobilier,NOV-003,Client,,,Marseille,
+C-104,CRM,Atlas Services,NOV-004,Client,,,Toulouse,
+C-105,CRM,Dune Emballages,NOV-005,Client,,,Rennes,
+C-106,CRM,Studio Lierre,NOV-006,Client,,,Nancy,
+C-107,CRM,Rivage Logistique,NOV-007,Client,,,Rouen,
+C-108,CRM,Maison Silex,NOV-008,Prospect,,,Lyon,
+C-109,CRM,Aurore Textile,NOV-009,Client,,,Angers,
+C-110,CRM,Azalée Éditions,,Prospect,,,Nantes,
+C-111,CRM,Laboratoire Céladon,NOV-012,Client,,,Caen,
+C-112,CRM,Atelier Vélin,NOV-013,Prospect,,,Tours,
+C-113,CRM,Pollen Médias,NOV-014,Client,,,Paris,
+C-114,CRM,Sillage Bureau,NOV-015,Client,,,Nantes,
+C-115,CRM,Verger Nord,NOV-016,Client,,,Arras,
+C-116,CRM,Quartz Signalétique,NOV-017,Client,,,Dijon,
+C-117,CRM,Atelier Datura,NOV-018,Prospect,,,Toulouse,
+C-118,CRM,Papeterie Sélène,NOV-019,Client,,,Paris,
+C-119,CRM,Mistral Outillage,NOV-020,Client,,,Marseille,
+C-120,CRM,Tilleul Habitat,NOV-021,Fermé,,,Lyon,
+C-121,CRM,Canopée Culture,NOV-022,Client,,,Brest,
+C-122,CRM,Éclat Vernis,NOV-023,Prospect,,,Strasbourg,
+C-123,CRM,Lagon Conseil,NOV-024,Client,,,Nice,
+C-124,CRM,brume optique,NOV-002,Client,,,Lille,
+C-125,CRM,Prisme Studio,NOV-025,Prospect,,,Nantes,
+C-126,CRM,Aster Verrerie,NOV-026,Client,,,Lille,
+C-127,CRM,Solstice Bureau,NOV-027,Client,,,Rouen,
+C-128,CRM,Opaline Services,NOV-028,Prospect,,,Bordeaux,
+C-129,CRM,Jonquille Atelier,NOV-029,Client,,,Tours,
+C-130,CRM,Orme Culture,NOV-030,Fermé,,,Rennes,
+F-201,Finance,ATELIER NACRE,NOV-001,,8 rue des Émaux,69003,Lyon,FR
+F-202,Finance,BRUME OPTIQUE,NOV-002,,26 allée des Primevères,59000,Lille,FR
+F-203,Finance,CEDRE MOBILIER,NOV-003,,7 rue du Banc Clair,13002,Marseille,FR
+F-204,Finance,DUNE EMBALLAGES,NOV-005,,19 rue de la Dune,,Rennes,FR
+F-205,Finance,STUDIO LIERRE,NOV-006,,4 impasse des Jardins Verts,54000,Nancy,FR
+F-206,Finance,RIVAGE LOGISTIQUE,NOV-007,,5 rue du Quai Serein,76000,Rouen,FR
+F-207,Finance,AURORE TEXTILE,NOV-009,,12 allée de la Filature,49000,Angers,FR
+F-208,Finance,ATLAS SERVICES,NOV-004,,18 rue des Grès,31000,Toulouse,FR
+F-209,Finance,Maison Silex,NOV-039,,24 rue du Silex Blanc,33000,Bordeaux,FR
+F-210,Finance,Ventoux Papeterie,NOV-031,,10 chemin des Plumes,84000,Avignon,FR
+F-211,Finance,AZALEE EDITIONS,NOV-010,,3 rue des Marges,44000,Nantes,FR
+F-212,Finance,LABORATOIRE CELADON,NOV-012,,,14000,Caen,FR
+F-213,Finance,TILLEUL HABITAT,NOV-021,,7 rue des Graines,69007,Lyon,FR
+F-214,Finance,POLLEN MEDIAS,NOV-014,,21 allée des Imprimeurs,75011,Paris,FR
+F-215,Finance,SILLAGE BUREAU,NOV-015,,9 rue des Voiles Claires,44000,Nantes,FR
+F-216,Finance,Verveine Industrie,NOV-032,,2 rue du Frémissement,21000,Dijon,FR
+F-217,Finance,Rivage Logistique,NOV-007,,5 rue du Quai Serein,76000,Rouen,FR
+F-218,Finance,LAGON CONSEIL,NOV-024,,16 passage des Eaux Claires,06000,Nice,FR
+F-219,Finance,Prune Papier,NOV-033,,13 allée des Carnets,45000,Orléans,FR
+F-220,Finance,Ardoise Marine,NOV-034,,4 rue des Basaltes,29200,Brest,
+F-221,Finance,Givre Matériaux,NOV-035,,8 chemin des Moraines,38000,Grenoble,FR
+F-222,Finance,Tamarin Distribution,NOV-036,,38 rue des Bocaux,86000,Poitiers,FR
+F-223,Finance,Moisson Studio,NOV-037,,6 allée du Grain Doré,51100,Reims,FR
+F-224,Finance,Cobalt Jardin,NOV-038,,22 impasse des Fougères,37000,Tours,FR
+F-225,Finance,Aube Céramique,NOV-040,,3 rue du Pot Bleu,87000,Limoges,FR
+F-226,Finance,Mirabelle Presse,NOV-041,,15 passage des Encres,57000,Metz,FR
+F-227,Finance,Granite Équipement,NOV-042,,31 rue des Roches Rondes,63000,Clermont-Ferrand,FR
+F-228,Finance,Ocre Papeterie,NOV-043,,2 allée des Pigments,28000,Chartres,FR
+F-229,Finance,Frêne Industries,NOV-044,,18 rue des Nervures,44300,Nantes,FR
+F-230,Finance,Corail Menuiserie,NOV-045,,41 rue des Établis,06100,Nice,FR
