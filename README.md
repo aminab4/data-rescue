@@ -1,6 +1,8 @@
 # Data Rescue | Gouvernance et qualité des données clients
 
-Étude de cas fictive en conseil SI et data management. Je pars de deux exports clients pour repérer les erreurs, proposer des règles communes et préciser qui s’occupe des corrections.
+Étude de cas fictive en conseil SI et data management. Je compare les données du commercial et de la finance pour repérer les erreurs, proposer des règles communes et préciser qui s’occupe des corrections.
+
+**Données 100 % synthétiques.** Les 60 fiches clients et les 36 factures ont été générées pour cette étude de cas. Elles contiennent volontairement des doublons, des adresses incomplètes et des erreurs de rattachement.
 
 [Voir le diagnostic SQL](docs/05-diagnostic-sql.md) · [Ouvrir les fiches clients](data/fiches-clients.csv) · [Lire le dossier de gouvernance](docs/02-gouvernance-et-risques.md)
 
@@ -24,7 +26,7 @@ L’objectif est de définir des règles communes et de préciser qui crée, vé
 | Durée du projet proposé | 12 semaines |
 | Résultat attendu | Des règles de qualité, des responsables identifiés et un suivi des corrections |
 
-Les résultats SQL sont calculés sur des données inventées pour le portfolio. Le pilote de 200 fiches et son planning font partie du scénario d’entreprise.
+Le diagnostic SQL porte sur cet extrait. Le pilote de 200 fiches et son planning font partie du scénario d’entreprise.
 
 ## Mokka enquête 🐾
 

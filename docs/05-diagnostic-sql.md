@@ -1,6 +1,6 @@
 # 05 Diagnostic SQL sur les données fictives
 
-Le commercial tient ses fiches dans le CRM. La finance utilise ses propres fiches pour la facturation. J’examine les deux exports pour comprendre ce qui peut fausser les chiffres et ce qui mérite une correction.
+Les fiches clients et les factures ont été générées pour cette étude de cas. Elles simulent deux outils, le CRM du commercial et le système de facturation de la finance. J’examine leurs données pour comprendre ce qui peut fausser les chiffres et ce qui mérite une correction.
 
 ## Les fichiers
 
