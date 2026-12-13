@@ -66,6 +66,6 @@ Ce projet me permet d’aborder les données du point de vue de leur gestion dan
 
 ## Auteur
 
-Amina Boukyoud, Bachelor Ingénierie des données & Business Intelligence.
+Amina, Bachelor Ingénierie des données & Business Intelligence.
 
 [LinkedIn](https://www.linkedin.com/in/amina-b-046331355)
